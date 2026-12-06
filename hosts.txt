@@ -1,0 +1,20 @@
+# Title: Custom Ads and Trackers Blocklist
+# Description: Block detected mobile ads and tracking domains.
+# Last updated: 2026-12-06
+# Number of unique domains: 6
+
+# Pangle
+0.0.0.0 api16-access-ttp.tiktokpangle.us
+0.0.0.0 api16-access-wf-sg.pangle.io
+
+# Vungle
+0.0.0.0 logs.ads.vungle.com
+
+# AppLovin
+0.0.0.0 rt.applovin.com
+
+# AppsFlyer
+0.0.0.0 mtv6t7.launches.appsflyersdk.com
+0.0.0.0 mtv6t7.cdn-settings.appsflyersdk.com
+
+# End of hosts list
