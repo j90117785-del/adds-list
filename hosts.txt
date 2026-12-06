@@ -1,20 +1,49 @@
 # Title: Custom Ads and Trackers Blocklist
-# Description: Block detected mobile ads and tracking domains.
 # Last updated: 2026-12-06
-# Number of unique domains: 6
+# Number of unique domains: 44
+# Exact domains observed in traffic; shared and uncertain hosts excluded.
 
-# Pangle
+0.0.0.0 adclick.g.doubleclick.net
+0.0.0.0 adx.mossturbo.com
+0.0.0.0 ae.iads.unity3d.com
 0.0.0.0 api16-access-ttp.tiktokpangle.us
 0.0.0.0 api16-access-wf-sg.pangle.io
-
-# Vungle
+0.0.0.0 cdn-lb.vungle.com
+0.0.0.0 cdn.iads.unity3d.com
+0.0.0.0 cdn.liftoffintl-creatives.io
+0.0.0.0 cfg-sg2-b.pangle.io
+0.0.0.0 d.applovin.com
+0.0.0.0 engagements.appsflyer.com
+0.0.0.0 ether-pack-sg.pangle.io
+0.0.0.0 events.ads.vungle.com
+0.0.0.0 gateway.unityads.unity3d.com
+0.0.0.0 googleads.g.doubleclick.net
+0.0.0.0 i-sdk.mediation.unity3d.com
+0.0.0.0 img.applovin.com
+0.0.0.0 impression.appsflyer.com
+0.0.0.0 info-events-service.magnite.com
+0.0.0.0 ingest-my-b.pangle.io
 0.0.0.0 logs.ads.vungle.com
-
-# AppLovin
-0.0.0.0 rt.applovin.com
-
-# AppsFlyer
-0.0.0.0 mtv6t7.launches.appsflyersdk.com
+0.0.0.0 mediation-sg.pangle.io
+0.0.0.0 mediation-sg2-log.pangle.io
+0.0.0.0 ms.applovin.com
+0.0.0.0 mtg-h5.mtgglobals.com
 0.0.0.0 mtv6t7.cdn-settings.appsflyersdk.com
-
-# End of hosts list
+0.0.0.0 mtv6t7.launches.appsflyersdk.com
+0.0.0.0 o-sdk.mediation.unity3d.com
+0.0.0.0 p16-be-pack-va.i18n-pglstatp.com
+0.0.0.0 pagead2.googlesyndication.com
+0.0.0.0 pok.mintegral.net
+0.0.0.0 prod-bid.applovin.com
+0.0.0.0 prod-e.axon.ai
+0.0.0.0 prod-e4.axon.ai
+0.0.0.0 res1.applovin.com
+0.0.0.0 rt.applovin.com
+0.0.0.0 sdk.cloudx.io
+0.0.0.0 sdkopmetrics-eu.dsp-api.moloco.com
+0.0.0.0 sf16-static.i18n-pglstatp.com
+0.0.0.0 sg-new-hb-bid-feedback.mtgglobals.com
+0.0.0.0 sts.applovin.com
+0.0.0.0 t.applovin.com
+0.0.0.0 tpc.googlesyndication.com
+0.0.0.0 www.googletagservices.com
